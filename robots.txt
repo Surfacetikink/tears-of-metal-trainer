@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://surfacetikink.github.io/tears-of-metal-trainer/sitemap.xml
